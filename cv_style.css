@@ -1,0 +1,161 @@
+
+/* General Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+
+/* Header */
+
+header {
+    background-color: #34345c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+
+/* Sections */
+
+section {
+    background-color: white;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+/* Personal Information */
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.info img {
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+/* Education Table */
+
+/* Education Table Grid */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #34345c;
+    color: white;
+}
+
+
+
+/* Lists */
+
+li {
+    margin: 8px 0;
+}
+
+dt {
+    margin-top: 15px;
+}
+
+
+/* Contact Form */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+button {
+    background-color: #34345c;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #55558a;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 10px;
+    color: #333;
+}
+
+
+/* Mobile Responsive Design */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    .info {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .info img {
+        width: 130px;
+        height: 130px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 6px;
+    }
+
+}
